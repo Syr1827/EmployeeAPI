@@ -16,6 +16,11 @@ Microservicio REST desarrollado con Spring Boot 3.5.7 y Java 21 para la gestión
     - Java 21 o superior
     - Maven 3.6+ (opcional, el proyecto incluye Maven Wrapper)
 
+- Pasos previos
+    - Clonar el repositorio
+  
+     git clone https://github.com/Syr1827/EmployeeAPI.git
+
 - Ejecutar la Aplicación
     - Windows (CMD):
     
@@ -29,14 +34,14 @@ Microservicio REST desarrollado con Spring Boot 3.5.7 y Java 21 para la gestión
     
     ./mvnw spring-boot:run
 
-##### La aplicación estará disponible en: http://127.0.0.1:8080 o http://localhost:8080
+#### Una vez realizado estos pasos, la aplicación estará disponible en: http://127.0.0.1:8080 o http://localhost:8080
 
 #### Documentación de la API
 Una vez ejecutada la aplicación, accede a:
 
-Swagger UI: http://localhost:8080/swagger-ui.html
+- Swagger UI: http://localhost:8080/swagger-ui.html
 
-OpenAPI JSON: http://localhost:8080/v3/api-docs
+- OpenAPI JSON: http://localhost:8080/v3/api-docs
 
 #### Datos Iniciales
 Los datos están hardcodeados en EmployeeRepositoryImpl con 5 empleados de ejemplo:
